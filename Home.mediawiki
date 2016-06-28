@@ -1,0 +1,16 @@
+==BloodLine==
+Welcome to the BloodLine wiki!
+<br>BloodLine is a website (to be developed) to track relations and take the knowledge of the past to the future generations.
+<br>This wiki details the investigations made, design, implementation, etc etc.
+
+==Need for BloodLine==
+Ever met a situation where 
+* '''step-1:''' in a family function, your mom/dad introduces a person ''A'' as ''your father's father's mother's sister's husband's second sister's ...... brother'' 
+* '''step-2:''' and just that, but ''not how to call him''
+* '''step-3:''' and then references the above person A after some 3-4 months to introduce that ''A's wife's step-mom's .... sister is the person B right before you''
+* '''step-4:''' loop to step-2 or step-1 (and you will come to know the variables need to follow some unique numbering similar to RTO vehicle plates to keep up with the number of functions you attend!!)
+The situation gets further more complicated in locales like India where you include ''right to marry'' while trying to provide relationship name to that person. And also, i presume that it isn't a ''directed acyclic graph''
+<br>''BloodLine'' is created in mind to solve that issue in realtime eventually!!
+
+==Glossary==
+* Relationship name (rname)- How you call/refer the person
